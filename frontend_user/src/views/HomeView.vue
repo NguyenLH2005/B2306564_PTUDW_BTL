@@ -10,7 +10,7 @@
             <i class="fa-solid fa-book-open-reader me-1.5"></i>Thư viện Tri Thức • Cổng Độc giả
           </span>
           <h2 class="h4 fw-bold text-library mb-1 lh-sm">
-            Tra cứu kho sách & đặt giữ chỗ trực tuyến dễ dàng
+            Tra cứu kho sách & đăng ký mượn sách trực tuyến dễ dàng
           </h2>
           <p class="text-secondary small mb-0">
             Tìm kiếm sách theo thể loại, nhà xuất bản, vị trí kệ, theo dõi tồn kho thực tế và quản lý phiếu mượn của bạn.
